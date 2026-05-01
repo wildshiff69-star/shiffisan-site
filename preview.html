@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHIFFISAN - Handmade Crafts</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: black;
+}
+
+nav h1 {
+    color: #e60023;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #000, #1a0000);
+}
+
+.hero img {
+    width: 150px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #ccc;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #e60023;
+    color: white;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>SHIFFISAN</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="logo.png" alt="logo">
+    <h2>Handmade With Passion</h2>
+    <p>Premium handmade lamps, keychains, clocks & crafts</p>
+    <button class="btn">Shop Now</button>
+    <button class="btn">Custom Order</button>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section">
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Handmade Lamp</h3>
+            <p>$25</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Wooden Clock</h3>
+            <p>$35</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Keychain</h3>
+            <p>$10</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Craft Box</h3>
+            <p>$40</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>About SHIFFISAN</h2>
+    <p>
+        SHIFFISAN is a premium handmade brand creating unique crafts with passion.
+        Every item is designed with creativity, love, and attention to detail.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+    <h2>Contact Us</h2>
+    <p>Facebook: Shiffisan Handmade</p>
+    <p>Email: shiffisan@gmail.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 SHIFFISAN. Handmade with passion.</p>
+</footer>
+
+</body>
+</html>
